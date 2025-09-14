@@ -1,0 +1,84 @@
+# Unity - Text files (tracked normally, no LFS)
+*.cs     diff=csharp text
+# *.shader text
+*.json   text
+*.xml    text
+*.yml    text
+*.yaml   text
+*.md     text
+*.txt    text
+*.csv    text
+# *.meta   text
+# Unity - Large binary files (Git LFS)
+*.png    filter=lfs diff=lfs merge=lfs -text
+*.jpg    filter=lfs diff=lfs merge=lfs -text
+*.jpeg   filter=lfs diff=lfs merge=lfs -text
+*.tga    filter=lfs diff=lfs merge=lfs -text
+*.psd    filter=lfs diff=lfs merge=lfs -text
+*.gif    filter=lfs diff=lfs merge=lfs -text
+*.bmp    filter=lfs diff=lfs merge=lfs -text
+*.tiff   filter=lfs diff=lfs merge=lfs -text
+# Audio & Video
+*.mp4    filter=lfs diff=lfs merge=lfs -text
+*.mov    filter=lfs diff=lfs merge=lfs -text
+*.avi    filter=lfs diff=lfs merge=lfs -text
+*.wav    filter=lfs diff=lfs merge=lfs -text
+*.mp3    filter=lfs diff=lfs merge=lfs -text
+*.ogg    filter=lfs diff=lfs merge=lfs -text
+*.flac   filter=lfs diff=lfs merge=lfs -text
+# Compressed files
+*.zip    filter=lfs diff=lfs merge=lfs -text
+*.rar    filter=lfs diff=lfs merge=lfs -text
+*.7z     filter=lfs diff=lfs merge=lfs -text
+*.tar    filter=lfs diff=lfs merge=lfs -text
+*.gz     filter=lfs diff=lfs merge=lfs -text
+# 3D Models & Unity-specific assets
+*.fbx    filter=lfs diff=lfs merge=lfs -text
+*.obj    filter=lfs diff=lfs merge=lfs -text
+*.blend  filter=lfs diff=lfs merge=lfs -text
+*.prefab filter=lfs diff=lfs merge=lfs -text
+*.unity  filter=lfs diff=lfs merge=lfs -text
+*.mat    filter=lfs diff=lfs merge=lfs -text
+*.asset  filter=lfs diff=lfs merge=lfs -text
+*.ttf    filter=lfs diff=lfs merge=lfs -text
+*.otf    filter=lfs diff=lfs merge=lfs -text
+# Other binary files
+*.dll    filter=lfs diff=lfs merge=lfs -text
+*.exe    filter=lfs diff=lfs merge=lfs -text
+*.so     filter=lfs diff=lfs merge=lfs -text
+*.a      filter=lfs diff=lfs merge=lfs -text
+*.lib    filter=lfs diff=lfs merge=lfs -text
+# Exclude Unity cache and build folders
+[Ll]ibrary/* binary
+[Tt]emp/* binary
+[Bb]uilds/* binary
+[Bb]uild/* binary
+UserSettings/* binary
+Logs/* binary
+MemoryCaptures/* binary
+obj/** filter=lfs diff=lfs merge=lfs -text
+Packages/** filter=lfs diff=lfs merge=lfs -text
+ProjectSettings/** filter=lfs diff=lfs merge=lfs -text
+# Ensure Assets folder tracks only relevant large files
+Assets/**/*.psd    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.png    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.jpg    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.tga    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.mp4    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.fbx    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.wav    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.ogg    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.ttf    filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.prefab filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.unity  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.terrainlayer  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.meta  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.mat  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.prefab  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.asset  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.FBX  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.fbx  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.shadergraph  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.tif  filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.shader  filter=lfs diff=lfs merge=lfs -text
+*.tif filter=lfs diff=lfs merge=lfs -text

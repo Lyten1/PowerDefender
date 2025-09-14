@@ -1,0 +1,64 @@
+# =============== #
+# Unity-specific  #
+# =============== #
+
+# Игнорирование локальных файлов пользователей
+*.swp
+*.swo
+*.tmp
+*.bak
+*.pid
+*.seed
+# *.meta
+
+# Локальные папки и файлы Unity
+Temp/
+Library/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Кэш сборки и временные файлы
+# (лучше не коммитить, так как они создаются при каждом запуске)
+obj/
+Builds/
+Build/
+Assets/StreamingAssets/*.meta
+
+# Настройки сборки (не рекомендуется коммитить)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.cache
+*.pidb
+*.user
+*.booproj
+*.svd
+
+# Файлы для Rider / JetBrains
+.idea/
+*.iml
+
+# Временные файлы Visual Studio / Rider
+.vs/
+*.sln*
+*.csproj
+*.csproj.user
+*.unityproj
+
+# Лог-файлы
+*.log
+*.stacktrace
+*.crash
+
+# Файлы пакетов
+Packages/*
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+
+.DS_Store
+.plastic/
+.vscode/
+Assets/Prefabs/Imported/ALP_Assets/Realistic Terrain Textures Lite/Scenes/TerrainDATA/Terrain.asset
